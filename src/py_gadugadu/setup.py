@@ -26,7 +26,7 @@ setup(
     entry_points={
         'console_scripts': [
             'gadula = py_gadugadu.publisher_member_function:main',
-            'listener = py_gadugadu.subscriber_member_function:main',
+            'sluchacz = py_gadugadu.subscriber_member_function:main',
         ],
     },
 )
