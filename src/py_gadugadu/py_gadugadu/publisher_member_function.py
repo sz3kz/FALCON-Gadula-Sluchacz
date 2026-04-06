@@ -52,7 +52,7 @@ class Talker(Node):
         self.publisher_.publish(msg)
 
         # Internally log the sending of message to the topic (seen in terminal?)
-        self.get_logger().info(f'GADULA PUBLISHED TO MUWNICA: "{msg.data}"')
+        # self.get_logger().info(f'GADULA PUBLISHED TO MUWNICA: "{msg.data}"')
 
         # Increment iteration
         self.message_counter += 1

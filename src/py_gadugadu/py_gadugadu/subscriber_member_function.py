@@ -35,7 +35,8 @@ class Listener(Node):
         self.subscription  # prevent unused variable warning
 
     def listener_callback(self, msg):
-        self.get_logger().info(f'SLUCHACZ RECEIVED FROM MUWNICA: "{msg.data}"')
+        #self.get_logger().info(f'SLUCHACZ RECEIVED FROM MUWNICA: "{msg.data}"')
+        self.get_logger().info(f'[LOG]: {msg.data}')
 
 
 def main(args=None):
