@@ -1,3 +1,4 @@
+# can I declare my workspace ID here?
 PACKAGE = py_gadugadu
 VENV = .venv
 VENV_SETUP_SCRIPT = $(VENV)/bin/activate
