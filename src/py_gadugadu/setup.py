@@ -16,7 +16,7 @@ setup(
     zip_safe=True,
     maintainer='sz3kz',
     maintainer_email='139809645+sz3kz@users.noreply.github.com',
-    description='TODO: Package description',
+    description='Zadanie Rekrutacyjne: Gadula i Sluchacz',
     license='Apache-2.0',
     extras_require={
         'test': [
@@ -25,6 +25,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'gadula = py_gadugadu.publisher_member_function:main',
+            'listener = py_gadugadu.subscriber_member_function:main',
         ],
     },
 )

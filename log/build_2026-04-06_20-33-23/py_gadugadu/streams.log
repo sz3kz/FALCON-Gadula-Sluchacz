@@ -1,0 +1,44 @@
+[1.124s] Invoking command in '/home/proxi/Desktop/ROS-Gadula-Sluchacz/src/py_gadugadu': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_gadugadu build --build-base /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build install --record /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/install.log --single-version-externally-managed install_data
+[1.449s] running egg_info
+[1.449s] creating ../../build/py_gadugadu/py_gadugadu.egg-info
+[1.476s] writing ../../build/py_gadugadu/py_gadugadu.egg-info/PKG-INFO
+[1.476s] writing dependency_links to ../../build/py_gadugadu/py_gadugadu.egg-info/dependency_links.txt
+[1.476s] writing entry points to ../../build/py_gadugadu/py_gadugadu.egg-info/entry_points.txt
+[1.477s] writing requirements to ../../build/py_gadugadu/py_gadugadu.egg-info/requires.txt
+[1.477s] writing top-level names to ../../build/py_gadugadu/py_gadugadu.egg-info/top_level.txt
+[1.479s] writing manifest file '../../build/py_gadugadu/py_gadugadu.egg-info/SOURCES.txt'
+[1.534s] reading manifest file '../../build/py_gadugadu/py_gadugadu.egg-info/SOURCES.txt'
+[1.534s] adding license file 'LICENSE'
+[1.535s] writing manifest file '../../build/py_gadugadu/py_gadugadu.egg-info/SOURCES.txt'
+[1.535s] running build
+[1.535s] running build_py
+[1.535s] creating /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build
+[1.536s] creating /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build/lib
+[1.536s] creating /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build/lib/py_gadugadu
+[1.536s] copying py_gadugadu/subscriber_member_function.py -> /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build/lib/py_gadugadu
+[1.536s] copying py_gadugadu/__init__.py -> /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build/lib/py_gadugadu
+[1.536s] copying py_gadugadu/publisher_member_function.py -> /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build/lib/py_gadugadu
+[1.537s] copying py_gadugadu/py.typed -> /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build/lib/py_gadugadu
+[1.537s] running install
+[1.551s] running install_lib
+[1.585s] creating /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/python3.12/site-packages/py_gadugadu
+[1.585s] copying /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build/lib/py_gadugadu/subscriber_member_function.py -> /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/python3.12/site-packages/py_gadugadu
+[1.585s] copying /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build/lib/py_gadugadu/py.typed -> /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/python3.12/site-packages/py_gadugadu
+[1.585s] copying /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build/lib/py_gadugadu/__init__.py -> /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/python3.12/site-packages/py_gadugadu
+[1.585s] copying /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build/lib/py_gadugadu/publisher_member_function.py -> /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/python3.12/site-packages/py_gadugadu
+[1.586s] byte-compiling /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/python3.12/site-packages/py_gadugadu/subscriber_member_function.py to subscriber_member_function.cpython-312.pyc
+[1.586s] byte-compiling /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/python3.12/site-packages/py_gadugadu/__init__.py to __init__.cpython-312.pyc
+[1.586s] byte-compiling /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/python3.12/site-packages/py_gadugadu/publisher_member_function.py to publisher_member_function.cpython-312.pyc
+[1.587s] running install_data
+[1.587s] creating /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/share/ament_index
+[1.588s] creating /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/share/ament_index/resource_index
+[1.588s] creating /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/share/ament_index/resource_index/packages
+[1.588s] copying resource/py_gadugadu -> /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/share/ament_index/resource_index/packages
+[1.588s] copying package.xml -> /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/share/py_gadugadu
+[1.588s] running install_egg_info
+[1.615s] Copying ../../build/py_gadugadu/py_gadugadu.egg-info to /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/python3.12/site-packages/py_gadugadu-0.0.0-py3.12.egg-info
+[1.615s] running install_scripts
+[1.783s] Installing gadula script to /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/py_gadugadu
+[1.783s] Installing listener script to /home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/py_gadugadu
+[1.783s] writing list of installed files to '/home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/install.log'
+[1.818s] Invoked command in '/home/proxi/Desktop/ROS-Gadula-Sluchacz/src/py_gadugadu' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/proxi/Desktop/ROS-Gadula-Sluchacz/install/py_gadugadu/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py_gadugadu build --build-base /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/build install --record /home/proxi/Desktop/ROS-Gadula-Sluchacz/build/py_gadugadu/install.log --single-version-externally-managed install_data
