@@ -9,8 +9,7 @@ PACKAGE_ENVIRONMENT_SETUP_SCRIPT = ./install/setup.sh
 
 setup:
 	python3 --version
-	python3 -m venv .venv
-
+	python3 -m venv $(VENV)
 build:
 	. $(ROS_ENVIRONMENT_SETUP_SCRIPT); \
 	. $(VENV_SETUP_SCRIPT); \
